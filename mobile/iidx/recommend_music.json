@@ -1,41 +1,41 @@
 [
     {
-        "recommended_id": 2433,
+        "recommended_id": 2434,
         "type": 1,
         "message": "",
         "reward_id": 101,
-        "start_date": "2026-12-27 00:00:00",
-        "end_date": "2026-12-27 23:59:59",
+        "start_date": "2026-12-28 00:00:00",
+        "end_date": "2026-12-28 23:59:59",
         "recommended_music_list": [
             {
+                "recommended_no": 1,
+                "music_id": 3013
+            },
+            {
                 "recommended_no": 2,
-                "music_id": 14038
+                "music_id": 20018
             },
             {
                 "recommended_no": 0,
-                "music_id": 23054
-            },
-            {
-                "recommended_no": 1,
-                "music_id": 26090
+                "music_id": 21058
             }
         ]
     },
     {
-        "recommended_id": 5332,
+        "recommended_id": 5333,
         "type": 2,
-        "message": "ポップな曲を用意してみました！",
+        "message": "和を感じる曲ですね♪",
         "reward_id": 0,
-        "start_date": "2026-12-21 00:00:00",
-        "end_date": "2026-12-27 23:59:59",
+        "start_date": "2026-12-28 00:00:00",
+        "end_date": "2027-01-03 23:59:59",
         "recommended_music_list": [
             {
                 "recommended_no": 1,
-                "music_id": 11043
+                "music_id": 18060
             },
             {
                 "recommended_no": 0,
-                "music_id": 16035
+                "music_id": 28015
             }
         ]
     }
