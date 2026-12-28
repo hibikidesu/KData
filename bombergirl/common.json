@@ -88,16 +88,16 @@
             },
             {
                 "msg_id": {
-                    "<value>": 95
+                    "<value>": 102
                 },
                 "tag": {
                     "<value>": "GAME"
                 },
                 "message": {
-                    "<value>": "BonusGame=0;BonusNum=1;BonusMax=1;Map=84,105,130;MatchingType=1;TeamSyncType=1;NewBomPutFlagSystem=0;"
+                    "<value>": "BonusGame=0;BonusNum=1;BonusMax=1;Map=162,134,55;MatchingType=1;TeamSyncType=1;NewBomPutFlagSystem=0;"
                 },
                 "till_time": {
-                    "<value>": 9223372036825200000
+                    "<value>": 1799197200000
                 }
             }
         ],
@@ -108,7 +108,7 @@
                         "<value>": 1
                     },
                     "phase": {
-                        "<value>": 154
+                        "<value>": 160
                     }
                 },
                 {
@@ -476,7 +476,7 @@
                         "<value>": 5
                     },
                     "phase": {
-                        "<value>": 105
+                        "<value>": 112
                     }
                 },
                 {
@@ -484,7 +484,7 @@
                         "<value>": 7
                     },
                     "phase": {
-                        "<value>": 27
+                        "<value>": 28
                     }
                 },
                 {
@@ -673,6 +673,14 @@
                 },
                 {
                     "type": {
+                        "<value>": 9
+                    },
+                    "phase": {
+                        "<value>": 35
+                    }
+                },
+                {
+                    "type": {
                         "<value>": 10
                     },
                     "phase": {
@@ -684,7 +692,7 @@
                         "<value>": 101
                     },
                     "phase": {
-                        "<value>": 24
+                        "<value>": 27
                     }
                 }
             ]
@@ -696,10 +704,10 @@
                         "<value>": 5
                     },
                     "phase": {
-                        "<value>": 105
+                        "<value>": 112
                     },
                     "str_date": {
-                        "<value>": "9/2(水) 10:00 am ～ 9/16(水) 9:59 am"
+                        "<value>": "12/23(水) 10:00 am ～ 12/30(水) 9:59 am"
                     }
                 },
                 {
@@ -707,22 +715,54 @@
                         "<value>": 101
                     },
                     "phase": {
-                        "<value>": 24
+                        "<value>": 27
                     },
                     "str_date": {
-                        "<value>": "7/29(水)10:00 am ～ 9/16(水) 9:59 am"
+                        "<value>": "12/9(水)10:00 am ～ 1/6(水) 9:59 am"
                     }
                 }
             ]
         },
         "pick_gacha": {
             "gacha_id": {
-                "<value>": 105
+                "<value>": 112
             },
             "item": [
                 {
                     "item_id": {
-                        "<value>": 7
+                        "<value>": 10
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 855
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 856
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 859
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 860
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -738,7 +778,31 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 874
+                        "<value>": 867
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 878
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 879
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 880
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -754,7 +818,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1623
+                        "<value>": 1310
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -762,7 +826,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1624
+                        "<value>": 1499
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -770,7 +834,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1627
+                        "<value>": 1500
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -778,7 +842,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1628
+                        "<value>": 1501
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -786,7 +850,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1631
+                        "<value>": 1502
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -794,7 +858,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1632
+                        "<value>": 1699
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -802,7 +866,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 1633
+                        "<value>": 2264
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -810,7 +874,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 2040
+                        "<value>": 2265
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -818,7 +882,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 2229
+                        "<value>": 2266
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -826,7 +890,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 2230
+                        "<value>": 2267
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -842,6 +906,22 @@
                 },
                 {
                     "item_id": {
+                        "<value>": 2904
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 2905
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
                         "<value>": 2906
                     },
                     "pick_rate": {
@@ -850,7 +930,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 3349
+                        "<value>": 3628
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -858,7 +938,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 3352
+                        "<value>": 3629
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -866,7 +946,7 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 4347
+                        "<value>": 3630
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -874,7 +954,95 @@
                 },
                 {
                     "item_id": {
-                        "<value>": 4350
+                        "<value>": 3631
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 4537
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 5211
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 5212
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 5213
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 5214
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 5215
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 6409
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 6410
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 6411
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 6412
+                    },
+                    "pick_rate": {
+                        "<value>": 1
+                    }
+                },
+                {
+                    "item_id": {
+                        "<value>": 6413
                     },
                     "pick_rate": {
                         "<value>": 1
@@ -887,7 +1055,7 @@
                         "<value>": 2
                     },
                     "pick_rate": {
-                        "<value>": 60
+                        "<value>": 80
                     }
                 },
                 {
@@ -895,15 +1063,7 @@
                         "<value>": 3
                     },
                     "pick_rate": {
-                        "<value>": 30
-                    }
-                },
-                {
-                    "rare": {
-                        "<value>": 4
-                    },
-                    "pick_rate": {
-                        "<value>": 35
+                        "<value>": 80
                     }
                 },
                 {
@@ -911,7 +1071,7 @@
                         "<value>": 5
                     },
                     "pick_rate": {
-                        "<value>": 60
+                        "<value>": 75
                     }
                 }
             ]
@@ -986,7 +1146,7 @@
                     "<value>": 101
                 },
                 "phase": {
-                    "<value>": 24
+                    "<value>": 27
                 },
                 "data": [
                     {
@@ -1211,7 +1371,7 @@
         "r_match": {},
         "auxiliary_data": {
             "auxiliary_id": {
-                "<value>": 11
+                "<value>": 12
             },
             "page_num": {
                 "<value>": 1
@@ -1232,7 +1392,7 @@
                             "<value>": 1
                         },
                         "num": {
-                            "<value>": 3
+                            "<value>": 5
                         }
                     },
                     {
@@ -1243,7 +1403,7 @@
                             "<value>": 1
                         },
                         "num": {
-                            "<value>": 3
+                            "<value>": 5
                         }
                     },
                     {
@@ -1254,7 +1414,7 @@
                             "<value>": 1
                         },
                         "num": {
-                            "<value>": 2
+                            "<value>": 5
                         }
                     },
                     {
@@ -1265,7 +1425,7 @@
                             "<value>": 1
                         },
                         "num": {
-                            "<value>": 1
+                            "<value>": 5
                         }
                     },
                     {
@@ -1276,7 +1436,7 @@
                             "<value>": 1
                         },
                         "num": {
-                            "<value>": 1
+                            "<value>": 10
                         }
                     }
                 ]
@@ -1285,7 +1445,7 @@
         "point_event_boost": {
             "data": {
                 "event_id": {
-                    "<value>": 24
+                    "<value>": 27
                 },
                 "b_data": {
                     "idx": {
@@ -1298,7 +1458,7 @@
                         "<value>": true
                     },
                     "date_str": {
-                        "<value>": "7/29(水)10:00 am ～ 9/15(火) 4:29 am"
+                        "<value>": "12/9(水)10:00 am ～ 1/5(火) 4:29 am"
                     }
                 }
             }
