@@ -339,8 +339,8 @@
         "skill_level": 2,
         "skill_name_id": 2,
         "matching_assist": true,
-        "clear_rate": 9360,
-        "avg_score": 27436094,
+        "clear_rate": 9363,
+        "avg_score": 27432863,
         "tracks": [
             {
                 "track_no": 0,
@@ -369,8 +369,8 @@
         "skill_level": 3,
         "skill_name_id": 3,
         "matching_assist": true,
-        "clear_rate": 9326,
-        "avg_score": 27280015,
+        "clear_rate": 9327,
+        "avg_score": 27279315,
         "tracks": [
             {
                 "track_no": 0,
@@ -1239,8 +1239,8 @@
         "skill_level": 7,
         "skill_name_id": 7,
         "matching_assist": true,
-        "clear_rate": 8018,
-        "avg_score": 25363579,
+        "clear_rate": 8021,
+        "avg_score": 25367865,
         "tracks": [
             {
                 "track_no": 0,
@@ -1450,7 +1450,7 @@
         "skill_name_id": 9,
         "matching_assist": false,
         "clear_rate": 7990,
-        "avg_score": 25469492,
+        "avg_score": 25470003,
         "tracks": [
             {
                 "track_no": 0,
